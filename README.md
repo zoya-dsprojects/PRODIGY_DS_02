@@ -30,5 +30,16 @@ Passengers in higher classes had better survival chances.
 ### 4. Correlation Heatmap
 Analyzed relationships between numerical variables.
 
+## Key Insights
+- Female passengers had a higher survival rate than male passengers.
+- First-class passengers were more likely to survive than third-class passengers.
+- Most passengers were between 20 and 40 years old.
+- The Cabin column contained a large number of missing values and was removed.
+- Age missing values were filled using the median age.
+- Passenger class and gender had a strong influence on survival.
+
+## Conclusion
+
+Passenger class, gender, and age influenced survival rates. Female passengers and passengers in higher classes were more likely to survive.
 ## Conclusion
 Passenger class, gender, and age influenced survival rates. Female passengers and passengers in higher classes were more likely to survive.
